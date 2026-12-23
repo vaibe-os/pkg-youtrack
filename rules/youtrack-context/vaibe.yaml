@@ -1,0 +1,9 @@
+schema:
+  kind: Rule
+  version: 1.0
+name: youtrack-context
+summary: Read explicitly linked YouTrack issues as independent task context.
+version: 0.2.0
+rule:
+  main: RULE.md
+  order: 20
