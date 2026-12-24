@@ -2,7 +2,7 @@ schema:
   kind: Skill
   version: 1.0
 name: youtrack-context
-summary: Load the current user's linked YouTrack issue context without changing files or statuses.
+summary: Read linked issues and comments. Handle separately authorized employee actions with conflict checks.
 version: 0.2.0
 skill:
   main: SKILL.md

@@ -47,5 +47,8 @@ def main(command, input):
                     record["status"] = data["status"]
                 else:
                     record["data"] = data
+                    record["comments"] = response.get("comments", [])
+                    if not response.get("comments_verified"):
+                        record["error"] = "comments_unverified: " + response.get("comments_error", "update CLI")
         records.append(record)
     return {"provider": "youtrack", "records": records}
