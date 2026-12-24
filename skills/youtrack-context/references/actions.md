@@ -4,7 +4,7 @@ references_checked: "2026-12-24"
 
 # Employee actions
 
-Use a matching development CLI. The context script only reads linked issues. The separate `vaibe youtrack` command runs as the signed-in employee. It reads a single JSON object from private stdin. No token, tracker content or polling snapshot belongs in Git. Use a private pipe, never a shared request file. Examples use invented accounts and issues.
+Use CLI v0.2.0. The context script only reads linked issues. The separate `vaibe youtrack` command runs as the signed-in employee. It reads a single JSON object from private stdin. No token, tracker content or polling snapshot belongs in Git. Use a private pipe, never a shared request file. Examples use invented accounts and issues.
 
 ## Scope and preview
 

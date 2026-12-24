@@ -7,11 +7,11 @@ This package connects vAIbe-OS projects and workflows to YouTrack. The current r
 In an instance with project-management, install the tagged package from GitHub.
 
 ```sh
-vaibe package install github.com/vaibe-os/youtrack@v0.1.0
+vaibe package install github.com/vaibe-os/youtrack@v0.2.0
 vaibe instance guards
 ```
 
-For local development, use `vaibe package install <path-to-youtrack>` in a separate instance. Use matching development revisions of CLI, core and project-management for comments and employee actions. Scripts run inside vaibe on demand.
+For local development, use `vaibe package install <path-to-youtrack>` in a separate instance. Use v0.2.0 of the CLI, core and project-management for comments and employee actions. Scripts run inside vaibe on demand.
 
 ## Link a task
 
@@ -47,9 +47,9 @@ vaibe run youtrack context get --task "projects/Example/tasks/001-Example"
 
 Check omits issue titles and descriptions. Get returns the linked issue text. Read JSON records even on exit 1. Keep verified results and report individual failures. Empty links make no requests. The client uses HTTPS GET without redirects, with a 2 MiB response limit. Local and remote statuses remain independent.
 
-## Employee actions in development
+## Employee actions
 
-The development reader also returns comment pages, authors and UTC timestamps per issue. It reports incomplete discussions separately. A signed-in employee can explicitly preview and authorize a targeted write outside the script sandbox. See [employee actions](skills/youtrack-context/references/actions.md) for examples, conflict choices, retry limits and the separate linking step.
+The reader also returns comment pages, authors and UTC timestamps per issue. It reports incomplete discussions separately. A signed-in employee can explicitly preview and authorize a targeted write outside the script sandbox. See [employee actions](skills/youtrack-context/references/actions.md) for examples, conflict choices, retry limits and the separate linking step.
 
 ## Verify
 
